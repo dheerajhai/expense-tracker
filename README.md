@@ -21,4 +21,4 @@ Open `index.html` in any browser.
 
 
 ## Live Demo
-https://YOUR-USERNAME.github.io/expense-tracker/
+(https://dheerajhai.github.io/expense-tracker/)
