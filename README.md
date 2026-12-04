@@ -18,3 +18,7 @@ Open `index.html` in any browser.
 - Monthly charts
 - Edit an expense
 - Export to CSV
+
+
+## Live Demo
+https://YOUR-USERNAME.github.io/expense-tracker/
